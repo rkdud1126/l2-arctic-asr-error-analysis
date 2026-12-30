@@ -1,0 +1,64 @@
+model=tiny utterances=1200
+pearson(phone_errors_per_utt, utt_WER)=0.1045
+
+Utterance WER by phone-error count bucket (utts, WER):
+  0            utts=419 WER=0.1892
+  1            utts=161 WER=0.1463
+  2            utts=99 WER=0.1442
+  3+           utts=521 WER=0.1920
+  Mandarin:0   utts=172 WER=0.2394
+  Mandarin:1   utts=56 WER=0.1869
+  Mandarin:2   utts=28 WER=0.1513
+  Mandarin:3+  utts=344 WER=0.2203
+  Korean:0     utts=247 WER=0.1544
+  Korean:1     utts=105 WER=0.1250
+  Korean:2     utts=71 WER=0.1415
+  Korean:3+    utts=177 WER=0.1386
+
+Word-level ASR wrong rate (substituted/deleted in alignment):
+  Korean:has             165/944 = 0.1748
+  Korean:no              535/4675 = 0.1144
+  Mandarin:has           431/1703 = 0.2531
+  Mandarin:no            633/3949 = 0.1603
+  all                    1764/11271 = 0.1565
+  has_phone_error        596/2647 = 0.2252
+  l1:Korean              700/5619 = 0.1246
+  l1:Mandarin            1064/5652 = 0.1883
+  no_phone_error         1168/8624 = 0.1354
+  type:add               52/164 = 0.3171
+  type:del               107/309 = 0.3463
+  type:sub               513/2347 = 0.2186
+
+Top phone-error labels Mandarin:
+  Z>S:s 272
+  DH>D:s 258
+  IH>IY:s 181
+  N>NG:s 149
+  L>W:s 121
+  SIL>AH:a 82
+  R>SIL:d 66
+  L>SIL:d 62
+  EH>AE:s 59
+  TH>S:s 53
+  ER>AH:s 52
+  AH>AO:s 36
+  DH>L:s 33
+  AH>AA:s 32
+  V>W:s 31
+
+Top phone-error labels Korean:
+  DH>D:s 255
+  Z>S:s 240
+  IH>IY:s 108
+  EH>AE:s 60
+  D>T:s 34
+  R>SIL:d 19
+  V>B:s 18
+  L>R:s 16
+  IY>IH:s 15
+  SIL>AH:a 14
+  Z>JH:s 13
+  AH>AO:s 13
+  ER>AH:s 11
+  SIL>IH:a 11
+  TH>S:s 9

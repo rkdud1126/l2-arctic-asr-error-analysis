@@ -1,0 +1,14 @@
+ALL                                 WER=0.1816 CER=0.1037 words=11269
+L1=Korean                           WER=0.1431 CER=0.0769 words=5620
+L1=Korean model=tiny                WER=0.1431 CER=0.0769 words=5620
+L1=Mandarin                         WER=0.2199 CER=0.1305 words=5649
+L1=Mandarin model=tiny              WER=0.2199 CER=0.1305 words=5649
+model=tiny                          WER=0.1816 CER=0.1037 words=11269
+speaker=BWC                         WER=0.1952 CER=0.1187 words=1414
+speaker=HJK                         WER=0.1181 CER=0.0612 words=1405
+speaker=HKK                         WER=0.1930 CER=0.1035 words=1404
+speaker=LXC                         WER=0.2913 CER=0.1712 words=1411
+speaker=NCC                         WER=0.1928 CER=0.1143 words=1411
+speaker=TXHC                        WER=0.2003 CER=0.1177 words=1413
+speaker=YDCK                        WER=0.1265 CER=0.0695 words=1407
+speaker=YKWK                        WER=0.1346 CER=0.0733 words=1404
